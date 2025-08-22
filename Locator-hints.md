@@ -26,3 +26,86 @@
 | By placeholder             | `page.getByPlaceholder('placeholderText')`        | Match input by placeholder text       |
 | By test ID (data-testid)    | `page.getByTestId('testIdValue')`                  | Match by `data-testid` attribute       |
 | By title                   | `page.getByTitle('pageTitle')`                      | Match element by title attribute       |
+
+<br>
+<details>
+<summary><strong>✅ GOOD PRACTICES FOR PLAYWRIGHT LOCATORS</strong></summary>
+
+---
+
+### 1. Prioritize User-Facing Locators
+
+- **Official Docs**:  
+  Playwright recommends using locators that reflect how users perceive the page, such as roles, labels, and accessible names. This approach leads to more resilient tests.
+
+- **Community Insight**:  
+  Experts emphasize that user-facing locators are less likely to break with UI changes compared to DOM-based locators.  
+  _Sources: Medium, Bondar Academy_
+
+---
+
+### 2. Avoid XPath and Complex CSS Selectors
+
+- **Official Docs**:  
+  XPath and overly complex CSS selectors can be brittle and are discouraged unless absolutely necessary.
+
+- **Community Insight**:  
+  Discussions highlight that XPath locators often lead to flaky tests and should be avoided when possible.
+
+---
+
+### 3. Use `data-testid` for Stability
+
+- **Official Docs**:  
+  While not explicitly required, using `data-testid` attributes provides stable and intention-driven hooks for testing.
+
+- **Community Insight**:  
+  Many developers advocate for `data-testid` to ensure selectors remain reliable despite UI changes.  
+  _Sources: Medium_
+
+---
+
+### 4. Keep Selectors Simple and Readable
+
+- **Official Docs**:  
+  Simple, readable locators are easier to maintain and less prone to breaking.
+
+- **Community Insight**:  
+  Avoid overly complex or chained selectors when not needed. Favor clarity.  
+  _Sources: Robby Comstock, Medium_
+
+---
+
+### 5. Chain Locators for Precision
+
+- **Official Docs**:  
+  You can chain locators to scope your selection and narrow it down precisely.
+
+- **Community Insight**:  
+  Chaining and filtering locators helps reduce ambiguity and better target deeply nested elements.  
+  _Sources: Robby Comstock, Playwright Docs, Medium, Ray.run_
+
+---
+
+### 6. Utilize Playwright's Auto-Waiting
+
+- **Official Docs**:  
+  Playwright automatically waits for elements to be ready before performing actions — no need for manual `waitFor`.
+
+- **Community Insight**:  
+  Relying on built-in auto-waiting improves test reliability and reduces flakiness.  
+  _Sources: Dev Bookmarks, Playwright_
+
+---
+
+### 7. Handle Multiple Matching Elements Carefully
+
+- **Official Docs**:  
+  If multiple elements match a locator, Playwright throws unless you explicitly select one.
+
+- **Community Insight**:  
+  Use `.first()`, `.nth(index)`, or `.last()` to specify which match to use when multiple exist.
+
+---
+
+</details>
