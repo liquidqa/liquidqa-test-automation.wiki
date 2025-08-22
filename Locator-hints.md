@@ -1,28 +1,28 @@
-## [DOM - Based]
+# Locators Reference
 
-#### by Tag name:  &nbsp;  page.locator('tag')
+## [DOM-Based Locators]
 
-#### by ID:  &nbsp;  page.locator('#id')
+| Locator Type                   | Syntax Example                                 | Description                             |
+|-------------------------------|-----------------------------------------------|---------------------------------------|
+| By Tag name                   | `page.locator('tag')`                          | Select by HTML tag                     |
+| By ID                         | `page.locator('#id')`                          | Select by element ID                   |
+| By Class value                | `page.locator('.className')`                   | Select elements containing class      |
+| By full Class value           | `page.locator('[class="exactClassName"]')`    | Select elements with exact class attr |
+| By Attribute                  | `page.locator('[attr="value"]')`               | Select elements by attribute           |
+| By combining selectors        | `page.locator('tag[attr="value"][attr2]')`     | Combine multiple attribute selectors   |
+| By XPath (not recommended)   | `page.locator('//*[@id="value"]')`             | Select by XPath (avoid if possible)    |
 
-#### by Class value:  &nbsp;  page.locator('.className')
+---
 
-#### by full Class value:  &nbsp;  page.locator('[class="exactClassName"]')
+## [User-Facing Locators]
 
-#### by Attribute:  &nbsp;  page.locator('[attr="value"]')
-
-#### by combining different selectors:  &nbsp;  page.locator('tag[attr="value"][attr2]')
-
-#### by XPath - NOT RECOMMENDED for Playwright:  &nbsp;  page.locator('//*[@id="value"]')
-
-## [User facing locators]
-
-#### by partial text match:  &nbsp;  page.locator(':text("partialText")')
-#### by exact text match:  &nbsp;  page.locator(':text-is("exactText")')
-#### by role:  &nbsp;  page.getByRole('roleName',{name:'accessibleName'})
-#### by label:  &nbsp;  page.getByLabel('labelText')
-#### by placeholder:  &nbsp;  page.getByPlaceholder('placeholderText')
-#### by visible text:  &nbsp;  page.getByText('visibleText')
-#### by test ID (data-testid):  &nbsp;  page.getByTestId('testIdValue')
-#### by title:  &nbsp;  page.getByTitle('pageTitle')
-
-
+| Locator Type                 | Syntax Example                                   | Description                            |
+|-----------------------------|-------------------------------------------------|--------------------------------------|
+| By partial text match        | `page.locator(':text("partialText")')`          | Match elements containing text       |
+| By exact text match          | `page.locator(':text-is("exactText")')`         | Match elements with exact text        |
+| By visible text             | `page.getByText('visibleText')`                    | Match element by visible text         |
+| By role                     | `page.getByRole('roleName', { name: 'accessibleName' })` | Match by ARIA role and accessible name |
+| By label                   | `page.getByLabel('labelText')`                    | Match input by associated label       |
+| By placeholder             | `page.getByPlaceholder('placeholderText')`        | Match input by placeholder text       |
+| By test ID (data-testid)    | `page.getByTestId('testIdValue')`                  | Match by `data-testid` attribute       |
+| By title                   | `page.getByTitle('pageTitle')`                      | Match element by title attribute       |
