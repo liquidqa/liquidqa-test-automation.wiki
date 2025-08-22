@@ -1,5 +1,3 @@
-# Locators Reference
-
 ## [DOM-Based Locators]
 
 | Locator Type                   | Syntax Example                                 | Description                             |
@@ -28,8 +26,11 @@
 | By title                   | `page.getByTitle('pageTitle')`                      | Match element by title attribute       |
 
 <br>
+
+## Good Practices for Playwright Locators
+
 <details>
-<summary><strong>✅ GOOD PRACTICES FOR PLAYWRIGHT LOCATORS</strong></summary>
+<summary><strong>✅ Read more </strong></summary>
 
 ---
 
