@@ -1,17 +1,17 @@
-#Locators
+## Locators:
 
-by Tag name page.locator('tagName')
+- by Tag name:  &nbsp;  page.locator('tagName')
 
-by ID page.locator('#id')
+- by ID:  &nbsp;  page.locator('#id')
 
-be Class value page.locator('.class-name')
+- by Class value:  &nbsp;  page.locator('.class-name')
 
-by Class value [full] page.locator('[class="fullValue"]')
+- by Class value [full]:  &nbsp;  page.locator('[class="fullValue"]')
 
-by Attribute page.locator('[placeholder="value"]')
+- by Attribute:  &nbsp;  page.locator('[placeholder="value"]')
 
-by Xpath - NOT GOOD/REC for Playwright page.locator('//*[@id="value"]')
+- by Xpath - NOT GOOD/REC for Playwright:  &nbsp;  page.locator('//*[@id="value"]')
 
-by partial text match page.locator(':text("someText")')
+- by partial text match:  &nbsp;  page.locator(':text("someText")')
 
-by exact text match page.locator(':text-is("exactText")')
+- by exact text match:  &nbsp;  page.locator(':text-is("exactText")')
