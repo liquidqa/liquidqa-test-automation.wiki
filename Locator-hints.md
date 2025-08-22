@@ -1,18 +1,18 @@
-## [DOM-Based Locators]
+## 🔍 DOM-Based Locators
 
 | Locator Type                   | Syntax Example                                 | Description                             |
 |-------------------------------|-----------------------------------------------|---------------------------------------|
 | By Tag name                   | `page.locator('tag')`                          | Select by HTML tag                     |
 | By ID                         | `page.locator('#id')`                          | Select by element ID                   |
-| By Class value                | `page.locator('.className')`                   | Select elements containing class      |
-| By full Class value           | `page.locator('[class="exactClassName"]')`    | Select elements with exact class attr |
+| By Class name              | `page.locator('.className')`                   | Select elements containing class      |
+| By full Class name           | `page.locator('[class="exactClassName"]')`    | Select elements with exact class attr |
 | By Attribute                  | `page.locator('[attr="value"]')`               | Select elements by attribute           |
 | By combining selectors        | `page.locator('tag[attr="value"][attr2]')`     | Combine multiple attribute selectors   |
 | By XPath (not recommended)   | `page.locator('//*[@id="value"]')`             | Select by XPath (avoid if possible)    |
 
 ---
 
-## [User-Facing Locators]
+## 🕵️‍♂️ User-Facing Locators
 
 | Locator Type                 | Syntax Example                                   | Description                            |
 |-----------------------------|-------------------------------------------------|--------------------------------------|
@@ -27,11 +27,12 @@
 
 <br>
 
-## Good Practices for Playwright Locators
+## ✅ Good Practices for Playwright Locators
 
 <details>
-<summary><strong>✅ Read more </strong></summary>
+<summary><strong> 💬 Read more </strong></summary>
 
+### [Playwright Locators Documentation](https://playwright.dev/docs/locators)
 ---
 
 ### 1. Prioritize User-Facing Locators
@@ -41,7 +42,6 @@
 
 - **Community Insight**:  
   Experts emphasize that user-facing locators are less likely to break with UI changes compared to DOM-based locators.  
-  _Sources: Medium, Bondar Academy_
 
 ---
 
@@ -62,8 +62,7 @@
 
 - **Community Insight**:  
   Many developers advocate for `data-testid` to ensure selectors remain reliable despite UI changes.  
-  _Sources: Medium_
-
+ 
 ---
 
 ### 4. Keep Selectors Simple and Readable
@@ -73,7 +72,6 @@
 
 - **Community Insight**:  
   Avoid overly complex or chained selectors when not needed. Favor clarity.  
-  _Sources: Robby Comstock, Medium_
 
 ---
 
@@ -84,7 +82,6 @@
 
 - **Community Insight**:  
   Chaining and filtering locators helps reduce ambiguity and better target deeply nested elements.  
-  _Sources: Robby Comstock, Playwright Docs, Medium, Ray.run_
 
 ---
 
@@ -95,7 +92,6 @@
 
 - **Community Insight**:  
   Relying on built-in auto-waiting improves test reliability and reduces flakiness.  
-  _Sources: Dev Bookmarks, Playwright_
 
 ---
 
