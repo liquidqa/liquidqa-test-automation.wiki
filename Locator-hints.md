@@ -106,3 +106,35 @@
 ---
 
 </details>
+
+---
+## Some AI insights
+
+🧠 Selector Strategy – Best Practices (Playwright / TypeScript) 
+
+🎯 Main Goal
+
+A selector should survive the longest when:
+
+- UI changes
+
+- CSS/layout is refactored
+
+- the framework version changes
+
+- the app is localized (i18n)
+
+- A good selector describes what the element does, not how it looks.
+
+🏆 Golden Rule
+
+- Locator ≠ Assertion
+
+- Locator → how we find the element
+
+- Assertion → what we verify about it
+
+- Never mix the two unless you have no other option.
+
+
+
