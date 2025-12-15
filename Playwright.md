@@ -1,4 +1,4 @@
-## 1️⃣ Playwright + TypeScript 
+##  Playwright + TypeScript 
 
 ### Защо Playwright + TypeScript е „правилният“ избор 🔥
 
@@ -7,7 +7,7 @@
 * **Enums, interfaces, types** → стабилен и четим framework
 * **По-enterprise** → това се очаква на интервю и в сериозни проекти
 
-### Какво реално трябва да владееш 
+### 1️⃣ Какво реално трябва да владееш 
 
 > Фокус: **реално владеене**, не copy–paste automation.
 
@@ -75,138 +75,8 @@
 * Allure
 * Custom JSON reporters
 * Reporters за CI
-
 ---
-
-## 2️⃣ Playwright MCP (Model Context Protocol) – какво е това животно 🧠⚙️
-
-Това е **ново и advanced**, и все още малко хора реално го разбират.
-
-### MCP накратко
-
-**MCP = стандарт за това как AI модели (LLMs) работят с реални инструменти и контекст**.
-
-В твоя случай:
-
-```
-AI ↔ Playwright ↔ Browser ↔ App under test
-```
-
-Тоест AI-то **не само „генерира код“**, а:
-
-* вижда DOM
-* клика
-* чете текст
-* валидира състояние
-* взима screenshots
-* взима logs
-
-🔥 Държи се като **intelligent test agent**.
-
----
-
-## 3️⃣ Как MCP се връзва с Playwright
-
-Playwright е перфектен за MCP, защото:
-
-* има стабилен API
-* може да работи headless
-* може да се контролира програмно
-* има директен access до `page`, `locators`, `network`
-
-### Какво прави MCP + Playwright
-
-1. AI казва:
-
-   > „Отвори страницата, логни се, намери бутона **Submit**, виж дали е disabled“
-2. Playwright изпълнява
-3. Резултатът се връща обратно в модела
-4. Моделът **взима решение какво да прави след това**
-
-➡️ **Feedback loop**, не еднопосочно script execution.
-
----
-
-## 4️⃣ Реални use cases (много важно)
-
-### 🧪 1. AI-assisted test creation
-
-* AI минава през UI
-* сам открива flows
-* генерира test cases
-* превръща ги в Playwright tests
-
-⚠️ **Не replace-ва QA**, а го speed-ва ×5.
-
----
-
-### 🧪 2. Self-healing tests (тук става яко)
-
-* Locator се чупи ❌
-* AI:
-
-  * гледа DOM
-  * сравнява semantic meaning
-  * намира новия елемент
-  * предлага fix
-
-👉 **Future-level automation**.
-
----
-
-### 🧪 3. Exploratory testing с AI
-
-Вместо:
-
-> „Щракай тук, щракай там“
-
-Имаш:
-
-> „Explore critical paths for checkout flow and report anomalies“
-
-AI + Playwright =
-
-* кликове
-* неочаквани състояния
-* JS errors
-* network failures
-
----
-
-### 🧪 4. Debugging failed tests
-
-* Test пада в CI
-* AI:
-
-  * чете trace
-  * screenshots
-  * console errors
-  * network calls
-* казва:
-
-  > „Test failed because API X returned 500 after retry“
-
-🔥 **Зверски time saver**.
-
----
-
-## 5️⃣ Трябва ли ти това СЕГА?
-
-Честно и QA-to-QA:
-
-* ❌ Не за daily work още
-* ✅ Да го знаеш концептуално – **ДА**
-* 🔥 За future-proof senior profile – **АБСОЛЮТНО**
-
-На интервю:
-
-> „Работя с Playwright + TypeScript и следя MCP / AI-driven automation подходи“
-
-= **+100 аура**.
-
----
-
-## 6️⃣ Разширен Playwright Roadmap (TypeScript-first)
+## 2️⃣  Разширен Playwright Roadmap (TypeScript-first)
 
 > Цел: **от beginner → confident senior-level automation engineer**
 
@@ -312,4 +182,4 @@ AI + Playwright =
 * Fixtures контролират state
 * Playwright чака вместо теб – ако му позволиш
 
-👉 Ако това ти е ясно – вече си **над 80% от QA automation пазара**.
+👉 2️⃣ 3️⃣ 4️⃣ 5️⃣ 6️⃣
