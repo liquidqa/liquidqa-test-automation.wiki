@@ -1,5 +1,3 @@
-##  Playwright + TypeScript 
-
 ### Защо Playwright + TypeScript е „правилният“ избор 🔥
 
 * **Type safety** → по-малко runtime простотии
