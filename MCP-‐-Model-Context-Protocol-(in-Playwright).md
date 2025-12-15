@@ -130,21 +130,18 @@ AI + Playwright =
 
 ---
 
-## 5️⃣ Roadmap (как бих го подредил)
+## 5️⃣ Roadmap 
 
-### Фаза 1 (ти си тук)
+### Фаза 1 
 
 * Playwright + TypeScript (solid)
 * Clean POM + fixtures
 * API + UI combo
-
-### Фаза 2
-
 * Traces
 * Custom reporters
-* CI/CD (GitHub Actions / GitLab)
+* CI/CD
 
-### Фаза 3 (advanced / future)
+### Фаза 2 (advanced / future)
 
 * MCP concepts
 * AI-assisted test generation
