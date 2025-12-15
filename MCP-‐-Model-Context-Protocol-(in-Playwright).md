@@ -132,17 +132,6 @@ AI + Playwright =
 
 ## 5️⃣ Roadmap 
 
-### Фаза 1 
-
-* Playwright + TypeScript (solid)
-* Clean POM + fixtures
-* API + UI combo
-* Traces
-* Custom reporters
-* CI/CD
-
-### Фаза 2 (advanced / future)
-
 * MCP concepts
 * AI-assisted test generation
 * Smart debugging
